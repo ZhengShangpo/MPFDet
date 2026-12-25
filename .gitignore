@@ -1,0 +1,39 @@
+# Datasets and generated annotations
+dataset/*
+!dataset/**/*.py
+tools/bbox.json
+bbox.json
+
+# Training outputs and logs
+output/
+outputs/
+work_dirs/
+log/
+logs/
+test_result*/
+test_img*/
+
+# Model weights and exported models
+*.pdparams
+*.pdopt
+*.pdema
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+
+# Python and IDE caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Local environments and temporary files
+.env
+.venv/
+venv/
+tmp/
+*.tmp
+*.log

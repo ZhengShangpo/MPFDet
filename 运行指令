@@ -1,0 +1,12 @@
+python -m paddle.distributed.launch --gpus='0,1'  tools/train.py -c configs/damsdet/damsdet_r50vd_flir.yml -o pretrain_weights=coco_pretrain_weights.pdparams --eval
+
+
+
+# 在您的Python解释器中确认PaddlePaddle安装成功
+import paddle
+paddle.utils.run_check()
+
+# 确认PaddlePaddle版本
+python -c "import paddle; print(paddle.__version__)"
+
+
